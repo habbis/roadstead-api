@@ -7,7 +7,7 @@ gem "pg", "~> 1.1"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # https://github.com/norman/friendly_id
-gem "friendly_id", "~> 5.5.0"
+gem "friendly_id", "~> 5.6.0"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 # gem "jbuilder"
 
